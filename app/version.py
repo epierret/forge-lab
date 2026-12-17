@@ -9,3 +9,4 @@ def bump(version: str, part: str) -> str:
     raise ValueError(f"part mysterieuse et inconnue: {part}")
 # 1
 # 2
+# 3
