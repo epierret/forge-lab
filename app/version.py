@@ -13,3 +13,4 @@ def bump(version: str, part: str) -> str:
 # 4
 # 5
 # 6
+# 7
