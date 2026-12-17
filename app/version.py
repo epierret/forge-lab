@@ -7,3 +7,4 @@ def bump(version: str, part: str) -> str:
     if part == "patch":
         return f"{major}.{minor}.{patch + 1}"
     raise ValueError(f"part mysterieuse et inconnue: {part}")
+# 1
